@@ -2,137 +2,178 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Nova Builders LLC | Construcción en Utah</title>
+<title>Nova Builders | Utah</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Nova Builders LLC: concreto, cimientos, framing, drywall, paisajismo y casas a la medida en Utah. Licencia #14271957-5501.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#F3F5F8">
+<meta name="description" content="Nova Builders LLC. Casas a la medida, remodelaciones y home additions en Utah. Lic. #14271957-5501.">
+<link rel="icon" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#10253A;--ink2:#1B3B59;--paper:#F6F7F7;--conc:#DADDDF;--line:#C3C8CC;--yel:#F2B705;--txt:#1d2933;--mut:#5b6872}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font:17px/1.6 "Public Sans",system-ui,sans-serif;color:var(--txt);background:var(--paper)}
-h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:80%;line-height:1.02;letter-spacing:-.01em}
-a{color:inherit}.wrap{max-width:1100px;margin:auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
-.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font:800 1.25rem Archivo;font-stretch:80%;text-decoration:none}.logo b{color:var(--yel)}
-.nav nav{display:flex;gap:20px;align-items:center;font-size:.92rem}.nav nav a{text-decoration:none;opacity:.9}
-.lang{border:1px solid #fff6;background:none;color:#fff;border-radius:6px;padding:5px 10px;cursor:pointer;font:600 .85rem "Public Sans"}
-.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:84px 0 96px;
-background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:44px 44px}
-.hero:after{content:"";position:absolute;right:9%;top:0;bottom:0;width:3px;background:var(--yel)}
-.hero:before{content:"";position:absolute;right:calc(9% - 9px);bottom:26px;width:21px;height:21px;border-radius:50%;background:var(--yel)}
-.hero h1{font-size:clamp(2.6rem,8vw,5.6rem);font-weight:900;max-width:11ch}
-.hero p{max-width:46ch;margin:22px 0 30px;color:#d5dde4;font-size:1.12rem}
-.btn{display:inline-block;background:var(--yel);color:var(--ink);font-weight:600;padding:14px 24px;border-radius:6px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
-.btn.o{background:none;color:#fff;border:1.5px solid #fff8;margin-left:10px}
-.lic{margin-top:34px;font-size:.88rem;color:#aebbc7}
-section{padding:76px 0}section h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:10px}
-.sub{color:var(--mut);max-width:58ch;margin-bottom:36px}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:2px solid var(--ink)}
-.svc div{padding:22px 22px 26px 0;border-bottom:1px solid var(--line)}
-.svc h3{font-size:1.45rem;font-weight:800;margin-bottom:6px}.svc p{color:var(--mut);font-size:.96rem}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--conc),#c4c9cc);position:relative;border-radius:4px;overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover;display:block}
-.ph span{position:absolute;left:0;bottom:0;right:0;padding:26px 14px 10px;color:#fff;font-weight:600;background:linear-gradient(transparent,#10253Acc)}
-.fin{background:var(--ink);color:#fff}.fin .sub{color:#c3cfda}
-.calc{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
-label{display:block;font-size:.88rem;margin:14px 0 4px;font-weight:600}
-input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff;color:var(--txt)}
-.res{background:#fff;color:var(--txt);border-radius:8px;padding:28px;border-left:6px solid var(--yel)}
-.res big{display:block;font:900 3.2rem Archivo;font-stretch:80%;color:var(--ink)}.res small{color:var(--mut)}
-.res table{width:100%;margin-top:16px;border-collapse:collapse;font-size:.95rem}.res td{padding:7px 0;border-top:1px solid var(--line)}.res td:last-child{text-align:right;font-weight:600}
-.cta{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.info p{margin:10px 0}.info a{font-weight:600}
-form .btn{margin-top:18px;width:100%}.ok{display:none;margin-top:12px;font-weight:600}
-footer{background:#0a1a2a;color:#9fb0bf;padding:30px 0;font-size:.88rem}
-#bot{position:fixed;right:16px;bottom:16px;z-index:30}
-#bot>button{background:var(--yel);border:0;border-radius:50px;padding:14px 20px;font:700 .95rem "Public Sans";cursor:pointer;box-shadow:0 4px 14px #0004}
-#box{display:none;width:min(340px,calc(100vw - 32px));background:#fff;border-radius:10px;box-shadow:0 8px 30px #0006;margin-bottom:10px;overflow:hidden}
-#box.on{display:block}#box h4{background:var(--ink);color:#fff;padding:12px 16px;font:700 1rem Archivo}
-#msgs{padding:14px;max-height:240px;overflow:auto;font-size:.92rem}#msgs p{background:var(--conc);padding:9px 12px;border-radius:8px;margin-bottom:8px}
-#qs{padding:0 14px 14px;display:flex;flex-wrap:wrap;gap:6px}#qs button{border:1px solid var(--ink);background:none;border-radius:20px;padding:6px 11px;font:500 .82rem "Public Sans";cursor:pointer}
-@media(max-width:760px){.nav nav a.h{display:none}.calc,.cta{grid-template-columns:1fr}.hero:after,.hero:before{right:5%}.btn.o{margin:10px 0 0}}
-:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+:root{--bg:#F7F8F9;--p:#FFFFFF;--gold:#A8843F;--gl:#8A6A28;--line:#E2E5E8;--t:#161B21;--m:#6B7480}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
+body{font:300 17px/1.55 Jost,system-ui,sans-serif;background:var(--bg);color:var(--t);overflow-x:hidden}
+.w{max-width:1040px;margin:auto;padding:0 22px}
+.gold{background:linear-gradient(120deg,#8A6A28,#C9A45C 50%,#8A6A28);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:fixed;inset:0 0 auto;z-index:10;background:#F7F8F9e8;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:600 1.2rem "Cormorant Garamond";letter-spacing:.18em}
+.brand img{height:40px;width:auto;display:none}.hasLogo .brand img{display:block}.hasLogo .brand span{display:none}
+.lg{background:#fff;border:1px solid var(--line);color:var(--t);border-radius:30px;padding:8px 18px;font:500 .85rem Jost;cursor:pointer;letter-spacing:.1em}
+.hero{min-height:100svh;display:flex;align-items:center;text-align:center;padding-top:64px;background:linear-gradient(180deg,#F7F8F9f0 0%,#F7F8F9c0 45%,#F7F8F9f5 100%),url(sala.jpg) center/cover no-repeat,linear-gradient(180deg,#fff,var(--bg))}
+.hero img{display:none;height:150px;width:auto;margin:0 auto 22px}.hasLogo .hero img{display:block}
+h1{font:400 clamp(2.8rem,10vw,6.4rem)/1 "Cormorant Garamond",serif;letter-spacing:-.01em}
+h1 em{font-style:italic;font-weight:500}
+.tag{margin:22px 0 38px;color:var(--m);letter-spacing:.14em;font-size:.95rem}
+.row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 36px;border:1px solid var(--t);background:var(--t);color:#fff;font:500 1rem Jost;letter-spacing:.08em;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--gold);border-color:var(--gold)}
+.btn.o{background:none;color:var(--t)}.btn.o:hover{color:#fff}
+.rule{width:60px;height:2px;background:var(--gold);margin:0 auto 26px}
+section{padding:96px 0}section:nth-of-type(even){background:#fff}
+h2{font:400 clamp(2rem,7vw,3.6rem)/1.05 "Cormorant Garamond",serif;text-align:center;margin-bottom:44px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+.tile{background:none;border:0;border-bottom:1px solid var(--line);color:var(--t);text-align:left;padding:26px 4px;font:500 1.7rem "Cormorant Garamond";cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:.25s}
+.tile:after{content:"+";color:var(--gold);font:300 1.6rem Jost}
+.tile:hover,.tile.on{color:var(--gl);padding-left:14px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 20px;margin:0 -22px}.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 88%;max-width:560px;scroll-snap-align:center}
+.cmp{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:#e9ecef;user-select:none;touch-action:pan-y;box-shadow:0 10px 30px #1a243012}
+.cmp .l{position:absolute;inset:0;background-size:cover;background-position:center}
+.cmp .b{background:linear-gradient(135deg,#d5d9dd,#b9bfc6);clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .a{background:linear-gradient(135deg,#f1e3bd,#d8b867)}
+.cmp img{width:100%;height:100%;object-fit:cover;display:block}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;box-shadow:0 0 10px #0004;transform:translateX(-1px);pointer-events:none}
+.cmp .bar:after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:0 2px 12px #0004;display:grid;place-items:center;color:var(--t);font-size:1.1rem}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tg{position:absolute;top:14px;padding:5px 14px;background:#fffffff0;border-radius:30px;font:500 .75rem Jost;letter-spacing:.12em;pointer-events:none}
+.tg.x{left:14px}.tg.y{right:14px}
+.cap{font:500 1.5rem "Cormorant Garamond";margin-top:14px}
+.box{background:var(--p);border:1px solid var(--line);border-radius:8px;padding:34px;box-shadow:0 10px 40px #1a24300d}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.big{font:500 clamp(3.4rem,11vw,5.6rem)/1 "Cormorant Garamond"}
+.lab{display:flex;justify-content:space-between;color:var(--m);font-size:.9rem;margin:20px 0 6px}.lab b{color:var(--t);font-weight:500}
+input[type=range].r{width:100%;accent-color:var(--gold);height:32px}
+small{color:var(--m)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{background:#fff;border:1px solid var(--line);color:var(--t);border-radius:30px;padding:13px 20px;font:400 .95rem Jost;cursor:pointer}
+.chip.on{background:var(--t);color:#fff;border-color:var(--t)}
+.in{width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 2px;color:var(--t);font:1.05rem Jost;margin-bottom:10px;border-radius:0}
+.in::placeholder{color:var(--m)}.in:focus{outline:0;border-color:var(--gold)}
+.q .btn{width:100%;margin-top:14px}
+footer{padding:44px 0 56px;text-align:center;color:var(--m);font-size:.85rem;border-top:1px solid var(--line);background:#fff}
+.fab{position:fixed;right:16px;bottom:16px;z-index:12;width:60px;height:60px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;text-decoration:none;font-size:1.7rem;box-shadow:0 6px 24px #1a24302a}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:720px){.calc{grid-template-columns:1fr}.box{padding:22px}}
+
+/* gris y azul */
+:root{--bg:#F3F5F8;--p:#fff;--gold:#2563C9;--gl:#1D4ED8;--line:#DDE3EA;--t:#0E1A2B;--m:#5E6C7E}
+body{background:radial-gradient(900px 500px at 50% -80px,#8DB8FF2e,transparent 70%),#F3F5F8}
+header{background:#FFFFFFe8;box-shadow:0 1px 0 #DDE3EA,0 8px 30px #2563C910}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#FFFFFFf2 0%,#EAF1FBb8 45%,#F3F5F8f5 100%),url(sala.jpg) center/cover no-repeat,linear-gradient(180deg,#fff,#E6EEF9)}
+.hero:before{content:"";position:absolute;left:50%;top:34%;width:900px;height:900px;margin:-450px 0 0 -450px;background:radial-gradient(circle,#6FA8FF48 0%,#9EC3FF22 30%,transparent 62%);animation:glow 7s ease-in-out infinite;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 34%,#7FB0FF12 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(circle at 50% 34%,#000,transparent 70%);mask:radial-gradient(circle at 50% 34%,#000,transparent 70%);animation:spin 90s linear infinite;pointer-events:none}
+.hero .w{position:relative;z-index:1}
+@keyframes glow{0%,100%{opacity:.75;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sheen{to{background-position:200% 0}}
+.gold{background:linear-gradient(100deg,#1B3F7A 0%,#3B82F6 25%,#A9CBFF 40%,#3B82F6 55%,#1B3F7A 80%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s linear infinite}
+.hero img{filter:drop-shadow(0 8px 24px #3B82F655)}
+.rule{height:3px;width:80px;background:linear-gradient(90deg,transparent,#3B82F6,transparent);box-shadow:0 0 16px #3B82F699}
+.btn{background:linear-gradient(135deg,#4F94FF,#2563EB 55%,#1D4ED8);border-color:#2563EB;color:#fff;font-weight:500;box-shadow:0 10px 30px #2563EB44,inset 0 1px 0 #fff4;transition:.25s}
+.btn:hover{background:linear-gradient(135deg,#6BA6FF,#3B82F6 55%,#2563EB);border-color:#3B82F6;transform:translateY(-2px);box-shadow:0 14px 38px #3B82F666}
+.btn.o{background:#fff;color:#0E1A2B;border-color:#B9C7DA;box-shadow:0 6px 20px #2563C614}
+.btn.o:hover{color:#0E1A2B;background:#EAF1FB;border-color:#6FA8FF}
+section:nth-of-type(even){background:linear-gradient(180deg,#FFFFFF,#EEF3FA 60%,#FFFFFF)}
+h2:after{content:"";display:block;width:70px;height:3px;margin:18px auto 0;background:linear-gradient(90deg,transparent,#3B82F6,transparent);box-shadow:0 0 14px #3B82F680}
+.tile{border-bottom:1px solid #D5DDE8}
+.tile:hover,.tile.on{color:#1D4ED8;background:linear-gradient(90deg,#3B82F61c,transparent);box-shadow:inset 3px 0 0 #3B82F6}
+.box{border:1px solid #DDE3EA;background:linear-gradient(180deg,#fff,#F7F9FC);box-shadow:0 20px 60px #2563C61a}
+.cmp{box-shadow:0 18px 50px #2563C626;outline:1px solid #DDE3EA}
+.cmp .b{background:linear-gradient(135deg,#dfe3e8,#bcc4ce)}
+.cmp .a{background:linear-gradient(135deg,#DCEAFF,#8DB8FF 60%,#5B93F0)}
+.cmp .bar{box-shadow:0 0 18px #9EC3FF,0 0 4px #0003}
+.big{filter:drop-shadow(0 4px 18px #3B82F655)}
+.chip.on{background:linear-gradient(135deg,#4F94FF,#1D4ED8);color:#fff;border-color:#2563EB;box-shadow:0 6px 18px #2563EB44}
+.chip:hover{border-color:#6FA8FF}
+input[type=range].r{accent-color:#2563EB}
+.fab{border-color:#DDE3EA;box-shadow:0 8px 28px #2563C633}
+footer{background:linear-gradient(180deg,#fff,#E9EEF5)}
+@media(prefers-reduced-motion:reduce){.hero:before,.hero:after,.gold{animation:none}}
+
+/* fotos */
+.card[hidden]{display:none}
+.hasSala .hero{background:linear-gradient(180deg,#F3F5F8cc 0%,#F3F5F880 38%,#F3F5F8b3 78%,#F3F5F8 100%),url(sala.jpg) center/cover no-repeat}
+.hasSala .hero:before{opacity:.5}
+.hasSala h1,.hasSala .tag{text-shadow:0 2px 24px #fff}
+.hasSala .tag{color:#2a3646}
+.grid{columns:3 260px;column-gap:14px}
+.grid img{width:100%;display:block;margin:0 0 14px;border-radius:6px;cursor:zoom-in;break-inside:avoid;box-shadow:0 10px 30px #2563C61f;transition:.25s}
+.grid img:hover{transform:translateY(-3px);box-shadow:0 16px 40px #2563C638}
+#lb{position:fixed;inset:0;z-index:40;background:#0b1220ee;display:none;place-items:center;padding:20px;cursor:zoom-out}
+#lb.on{display:grid}#lb img{max-width:100%;max-height:92vh;border-radius:6px}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#top">NOVA <b>BUILDERS</b></a>
-<nav><a class="h" href="#servicios" data-t="n1">Servicios</a><a class="h" href="#obras" data-t="n2">Obras</a><a class="h" href="#financia" data-t="n3">Financiamiento</a><a class="h" href="#contacto" data-t="n4">Contacto</a><button class="lang" id="lang" aria-label="Idioma / Language">EN</button></nav></div></header>
+<header><div class="w nav"><div class="brand"><img src="logo.svg" alt="Nova Builders" onload="document.body.classList.add('hasLogo')"><span>NOVA BUILDERS</span></div><button class="lg" id="lg">EN</button></div></header>
 
-<div class="hero" id="top"><div class="wrap">
-<h1 data-t="h1">Construimos lo que dura.</h1>
-<p data-t="hp">Concreto, cimientos, framing, drywall, paisajismo y casas a la medida en Utah. Un solo contratista, un solo presupuesto claro.</p>
-<a class="btn" href="#contacto" data-t="cta1">Pide tu cotización gratis</a><a class="btn o" href="tel:+18019181236" data-t="cta2">Llamar 801-918-1236</a>
-<div class="lic" data-t="lic">Contratista general con licencia · #14271957-5501 · Utah</div>
+<div class="hero"><div class="w">
+<img src="logo.svg" alt="Nova Builders" onload="document.body.classList.add('hasLogo')" onerror="this.remove()">
+<div class="rule"></div>
+<h1 class="gold" data-t="h1">Hecho a su <em>medida.</em></h1>
+<p class="tag" data-t="tag">CONSTRUCCIÓN · UTAH</p>
+<div class="row"><a class="btn" href="#cotizar" data-t="b1">Cotizar</a><a class="btn o" href="tel:+18019181236">801-918-1236</a></div>
 </div></div>
 
-<section id="servicios"><div class="wrap">
-<h2 data-t="s1">Lo que hacemos</h2><p class="sub" data-t="s1p">Residencial y comercial, de la excavación al último detalle.</p>
-<div class="svc">
-<div><h3 data-t="a1">Concreto y cimientos</h3><p data-t="a1p">Losas, banquetas, muros y cimientos con 10 años de experiencia en concreto.</p></div>
-<div><h3 data-t="a2">Framing</h3><p data-t="a2p">Estructura sólida, con madera de ingeniería cuando el diseño lo pide.</p></div>
-<div><h3 data-t="a3">Drywall</h3><p data-t="a3p">25 años de oficio: acabados lisos, listos para pintar.</p></div>
-<div><h3 data-t="a4">Casas a la medida</h3><p data-t="a4p">Del plano a la entrega, con pagos por fases y sin sorpresas.</p></div>
-<div><h3 data-t="a5">Remodelaciones y ampliaciones</h3><p data-t="a5p">Cocinas, baños, garajes y ampliaciones para tu casa.</p></div>
-<div><h3 data-t="a6">Paisajismo</h3><p data-t="a6p">Patios, muros de contención y áreas exteriores.</p></div>
-</div></div></section>
+<section><div class="w"><h2 data-t="h2a">Servicios</h2><div class="tiles" id="tiles"></div></div></section>
 
-<section id="obras" style="background:#fff"><div class="wrap">
-<h2 data-t="g1">Obras recientes</h2><p class="sub" data-t="g1p">Proyectos reales de Nova Builders.</p>
-<div class="gal" id="gal"></div></div></section>
+<section><div class="w"><h2 data-t="h2b">Antes y después</h2><div class="rail" id="rail"></div></div></section>
 
-<section class="fin" id="financia"><div class="wrap">
-<h2 data-t="f1">Calcula tu pago mensual</h2><p class="sub" data-t="f1p">Estimado para proyectos financiados con Nova. Ajusta los números y ve tu pago al instante.</p>
-<div class="calc"><div>
-<label data-t="f2">Costo del proyecto ($)</label><input id="cost" type="number" value="60000" min="0" step="1000">
-<label data-t="f3">Enganche ($)</label><input id="down" type="number" value="10000" min="0" step="500">
-<label data-t="f4">Tasa anual (%)</label><input id="apr" type="number" value="9" min="0" step="0.25">
-<label data-t="f5">Plazo</label><select id="yrs"><option value="3">3</option><option value="5" selected>5</option><option value="10">10</option><option value="15">15</option></select>
-</div><div class="res"><small data-t="f6">Pago mensual estimado</small><big id="pay">$0</big>
-<table><tr><td data-t="f7">Monto financiado</td><td id="fin">$0</td></tr><tr><td data-t="f8">Intereses totales</td><td id="int">$0</td></tr><tr><td data-t="f9">Total a pagar</td><td id="tot">$0</td></tr></table>
-<small style="display:block;margin-top:14px" data-t="f10">Cálculo de referencia, no es una oferta de crédito. Términos finales por contrato.</small></div></div>
-</div></section>
+<section id="gal" hidden><div class="w"><h2 data-t="h2e">Proyectos</h2><div class="grid" id="grid"></div></div></section>
 
-<section id="contacto"><div class="wrap cta">
-<div class="info"><h2 data-t="c1">Hablemos de tu proyecto</h2><p class="sub" data-t="c1p">Cotización gratis. Te respondemos en 24 horas hábiles.</p>
-<p>📞 <a href="tel:+18019181236">801-918-1236</a></p>
-<p>✉️ <a href="mailto:novabuilders@yahoo.com">novabuilders@yahoo.com</a></p>
-<p>📍 13123 Acklins Dr, Herriman, UT 84096</p>
-<p><a href="https://wa.me/18019181236" target="_blank" rel="noopener">WhatsApp</a></p></div>
-<form id="f"><label data-t="c2">Nombre</label><input name="n" required autocomplete="name">
-<label data-t="c3">Teléfono</label><input name="t" type="tel" required autocomplete="tel">
-<label data-t="c4">Tipo de proyecto</label><select name="p"><option>Concreto / Concrete</option><option>Framing</option><option>Drywall</option><option>Casa a la medida / Custom home</option><option>Remodelación / Remodel</option><option>Paisajismo / Landscaping</option><option>Otro / Other</option></select>
-<label data-t="c5">Cuéntanos qué necesitas</label><textarea name="m" rows="4"></textarea>
-<button class="btn" data-t="c6">Enviar solicitud</button><p class="ok" id="ok" data-t="c7">Se abrió tu correo. Presiona enviar y listo.</p></form>
-</div></section>
+<section><div class="w"><h2 data-t="h2c">Su pago mensual</h2>
+<div class="box calc"><div>
+<div class="lab"><span data-t="cost">Proyecto</span><b id="vc"></b></div><input class="r" type="range" id="c" min="10000" max="500000" step="5000" value="60000">
+<div class="lab"><span data-t="down">Enganche</span><b id="vd"></b></div><input class="r" type="range" id="d" min="0" max="200000" step="2500" value="10000">
+<div class="lab"><span data-t="yrs">Años</span><b id="vy"></b></div><input class="r" type="range" id="y" min="1" max="20" step="1" value="5">
+<div class="lab"><span data-t="apr">Tasa</span><b id="va"></b></div><input class="r" type="range" id="a" min="0" max="20" step="0.5" value="9">
+</div><div><small data-t="pm">por mes</small><div class="big gold" id="pay">$0</div><small data-t="est">Estimado de referencia.</small></div></div></div></section>
 
-<footer><div class="wrap">© 2026 Nova Builders LLC · Licencia #14271957-5501 · Herriman, Utah</div></footer>
+<section id="cotizar"><div class="w q"><h2 data-t="h2d">Su cotización</h2>
+<div class="box"><div class="chips" id="chips"></div>
+<input class="in" id="n" autocomplete="name"><input class="in" id="p" type="tel" autocomplete="tel">
+<button class="btn" id="wa">WhatsApp</button><button class="btn o" id="em">Email</button></div></div></section>
 
-<div id="bot"><div id="box"><h4 data-t="b0">Preguntas rápidas</h4><div id="msgs"><p data-t="b1">Hola, soy el asistente de Nova Builders. ¿Qué quieres saber?</p></div><div id="qs"></div></div><button id="bb" data-t="b9">Preguntas</button></div>
+<footer><div class="w">Nova Builders LLC · Lic. #14271957-5501<br>13123 Acklins Dr, Herriman, UT · novabuilders@yahoo.com</div></footer>
+<div id="lb"><img alt=""></div>
+<a class="fab" href="https://wa.me/18019181236" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 
 <script>
-const T={es:{n1:"Servicios",n2:"Obras",n3:"Financiamiento",n4:"Contacto",h1:"Construimos lo que dura.",hp:"Concreto, cimientos, framing, drywall, paisajismo y casas a la medida en Utah. Un solo contratista, un solo presupuesto claro.",cta1:"Pide tu cotización gratis",cta2:"Llamar 801-918-1236",lic:"Contratista general con licencia · #14271957-5501 · Utah",s1:"Lo que hacemos",s1p:"Residencial y comercial, de la excavación al último detalle.",a1:"Concreto y cimientos",a1p:"Losas, banquetas, muros y cimientos con 10 años de experiencia en concreto.",a2:"Framing",a2p:"Estructura sólida, con madera de ingeniería cuando el diseño lo pide.",a3:"Drywall",a3p:"25 años de oficio: acabados lisos, listos para pintar.",a4:"Casas a la medida",a4p:"Del plano a la entrega, con pagos por fases y sin sorpresas.",a5:"Remodelaciones y ampliaciones",a5p:"Cocinas, baños, garajes y ampliaciones para tu casa.",a6:"Paisajismo",a6p:"Patios, muros de contención y áreas exteriores.",g1:"Obras recientes",g1p:"Proyectos reales de Nova Builders.",f1:"Calcula tu pago mensual",f1p:"Estimado para proyectos financiados con Nova. Ajusta los números y ve tu pago al instante.",f2:"Costo del proyecto ($)",f3:"Enganche ($)",f4:"Tasa anual (%)",f5:"Plazo (años)",f6:"Pago mensual estimado",f7:"Monto financiado",f8:"Intereses totales",f9:"Total a pagar",f10:"Cálculo de referencia, no es una oferta de crédito. Términos finales por contrato.",c1:"Hablemos de tu proyecto",c1p:"Cotización gratis. Te respondemos en 24 horas hábiles.",c2:"Nombre",c3:"Teléfono",c4:"Tipo de proyecto",c5:"Cuéntanos qué necesitas",c6:"Enviar solicitud",c7:"Se abrió tu correo. Presiona enviar y listo.",b0:"Preguntas rápidas",b1:"Hola, soy el asistente de Nova Builders. ¿Qué quieres saber?",b9:"Preguntas"},
-en:{n1:"Services",n2:"Projects",n3:"Financing",n4:"Contact",h1:"We build what lasts.",hp:"Concrete, foundations, framing, drywall, landscaping and custom homes in Utah. One contractor, one clear budget.",cta1:"Get your free quote",cta2:"Call 801-918-1236",lic:"Licensed general contractor · #14271957-5501 · Utah",s1:"What we do",s1p:"Residential and commercial, from excavation to the last detail.",a1:"Concrete & foundations",a1p:"Slabs, flatwork, walls and foundations backed by 10 years in concrete.",a2:"Framing",a2p:"Solid structure, with engineered lumber when the design calls for it.",a3:"Drywall",a3p:"25 years in the trade: smooth finishes, ready to paint.",a4:"Custom homes",a4p:"From plans to handoff, with phased payments and no surprises.",a5:"Remodels & additions",a5p:"Kitchens, baths, garages and additions for your home.",a6:"Landscaping",a6p:"Patios, retaining walls and outdoor areas.",g1:"Recent projects",g1p:"Real Nova Builders work.",f1:"Estimate your monthly payment",f1p:"For projects financed with Nova. Adjust the numbers and see your payment instantly.",f2:"Project cost ($)",f3:"Down payment ($)",f4:"Annual rate (%)",f5:"Term (years)",f6:"Estimated monthly payment",f7:"Amount financed",f8:"Total interest",f9:"Total to pay",f10:"Reference estimate only, not a credit offer. Final terms per contract.",c1:"Let's talk about your project",c1p:"Free quote. We reply within 1 business day.",c2:"Name",c3:"Phone",c4:"Project type",c5:"Tell us what you need",c6:"Send request",c7:"Your email app opened. Press send and you're done.",b0:"Quick questions",b1:"Hi, I'm the Nova Builders assistant. What would you like to know?",b9:"Questions"}};
-const Q={es:[["¿Dan cotización gratis?","Sí. Llena el formulario o llama al 801-918-1236 y te respondemos en 24 horas hábiles."],["¿Qué áreas cubren?","Trabajamos en Utah, con base en Herriman."],["¿Tienen licencia?","Sí. Licencia de contratista #14271957-5501."],["¿Ofrecen financiamiento?","Sí, en proyectos seleccionados. Usa la calculadora y platicamos los términos."]],
-en:[["Is the quote free?","Yes. Fill out the form or call 801-918-1236 and we reply within 1 business day."],["Where do you work?","We work across Utah, based in Herriman."],["Are you licensed?","Yes. Contractor license #14271957-5501."],["Do you offer financing?","Yes, on select projects. Use the calculator and we'll go over terms."]]};
-const P=["Casa a la medida|Custom home","Garaje|Garage addition","Showroom comercial|Commercial showroom","Concreto|Concrete","Remodelación|Remodel","Interior comercial|Commercial interior"];
-let L=localStorage.getItem("nbl")||((navigator.language||"es").startsWith("en")?"en":"es");
-const $=s=>document.querySelector(s),f$=n=>"$"+Math.round(n).toLocaleString("en-US");
-function calc(){const c=+$("#cost").value||0,d=+$("#down").value||0,a=(+$("#apr").value||0)/1200,n=(+$("#yrs").value)*12,p=Math.max(c-d,0);
-const m=a?p*a/(1-Math.pow(1+a,-n)):p/n;$("#pay").textContent=f$(m);$("#fin").textContent=f$(p);$("#int").textContent=f$(m*n-p);$("#tot").textContent=f$(m*n)}
-function gal(){$("#gal").innerHTML=P.map((p,i)=>`<div class="ph"><img src="img/obra${i+1}.jpg" alt="${p.split("|")[L=="es"?0:1]}" loading="lazy" onerror="this.remove()"><span>${p.split("|")[L=="es"?0:1]}</span></div>`).join("")}
-function qs(){$("#qs").innerHTML=Q[L].map((q,i)=>`<button data-i="${i}">${q[0]}</button>`).join("")}
-function setL(l){L=l;localStorage.setItem("nbl",l);document.documentElement.lang=l;$("#lang").textContent=l=="es"?"EN":"ES";
-document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[l][e.dataset.t]);gal();qs()}
-$("#lang").onclick=()=>setL(L=="es"?"en":"es");
-$("#qs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const q=Q[L][b.dataset.i],m=$("#msgs");m.innerHTML+=`<p style="background:#F2B705">${q[0]}</p><p>${q[1]}</p>`;m.scrollTop=1e4};
-$("#bb").onclick=()=>$("#box").classList.toggle("on");
-["cost","down","apr","yrs"].forEach(i=>$("#"+i).oninput=calc);
-$("#f").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
-location.href="mailto:novabuilders@yahoo.com?subject="+encodeURIComponent("Cotización: "+d.get("p"))+"&body="+encodeURIComponent(`Nombre: ${d.get("n")}\nTeléfono: ${d.get("t")}\nProyecto: ${d.get("p")}\n\n${d.get("m")}`);$("#ok").style.display="block"};
+const T={es:{h1:"Hecho a su <em>medida.</em>",tag:"CONSTRUCCIÓN · UTAH",b1:"Cotizar",h2a:"Servicios",h2b:"Antes y después",h2c:"Su pago mensual",h2d:"Su cotización",h2e:"Proyectos",cost:"Proyecto",down:"Enganche",yrs:"Años",apr:"Tasa",pm:"por mes",est:"Estimado de referencia.",nm:"Nombre",ph:"Teléfono",b:"ANTES",a:"DESPUÉS"},
+en:{h1:"Built to your <em>measure.</em>",tag:"CONSTRUCTION · UTAH",b1:"Get a quote",h2a:"Services",h2b:"Before & after",h2c:"Your monthly payment",h2d:"Your quote",h2e:"Projects",cost:"Project",down:"Down payment",yrs:"Years",apr:"Rate",pm:"per month",est:"Reference estimate only.",nm:"Name",ph:"Phone",b:"BEFORE",a:"AFTER"}};
+const S=[["Concreto","Concrete"],["Framing","Framing"],["Drywall","Drywall"],["Casas a la medida","Custom homes"],["Remodelaciones","Remodels"],["Home additions","Home additions"]];
+const O=[["Home addition","Home addition"],["Remodelación","Remodel"],["Concreto","Concrete"],["Cocina","Kitchen"],["Baño","Bathroom"],["Casa a la medida","Custom home"]];
+let L=localStorage.nbl||(navigator.language.startsWith("en")?"en":"es"),sel=null;
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),M=n=>"$"+Math.round(n).toLocaleString("en-US"),I=()=>L=="es"?0:1;
+function draw(){$("#tiles").innerHTML=S.map((s,k)=>`<button class="tile ${sel==k?"on":""}" data-k="${k}">${s[I()]}</button>`).join("");
+$("#chips").innerHTML=S.map((s,k)=>`<button class="chip ${sel==k?"on":""}" data-k="${k}">${s[I()]}</button>`).join("");
+$("#rail").innerHTML=O.map((o,k)=>`<div class="card" ${k>2?"hidden":""}><div class="cmp" style="--p:50%"><div class="l a"><img src="despues${k+1}.jpg" alt="" onerror="this.remove()"></div><div class="l b"><img src="antes${k+1}.jpg" alt="" onload="this.closest('.card').hidden=false" onerror="this.remove()"></div><div class="bar"></div><span class="tg x">${T[L].b}</span><span class="tg y">${T[L].a}</span><input type="range" min="0" max="100" value="50" aria-label="${T[L].b} / ${T[L].a}"></div><div class="cap">${o[I()]}</div></div>`).join("");
+$$(".cmp input").forEach(r=>r.oninput=()=>r.parentNode.style.setProperty("--p",r.value+"%"));
+$("#n").placeholder=T[L].nm;$("#p").placeholder=T[L].ph}
+function setL(l){L=l;localStorage.nbl=l;document.documentElement.lang=l;$("#lg").textContent=l=="es"?"EN":"ES";
+$$("[data-t]").forEach(e=>{const v=T[l][e.dataset.t];e.dataset.t=="h1"?e.innerHTML=v:e.textContent=v});draw()}
+function pick(e){const b=e.target.closest("[data-k]");if(!b)return;sel=+b.dataset.k;draw();if(b.classList.contains("tile"))$("#cotizar").scrollIntoView()}
+$("#tiles").onclick=pick;$("#chips").onclick=pick;$("#lg").onclick=()=>setL(L=="es"?"en":"es");
+function calc(){const c=+$("#c").value,d=Math.min(+$("#d").value,c),y=+$("#y").value,r=+$("#a").value/1200,n=y*12,p=c-d,m=r?p*r/(1-Math.pow(1+r,-n)):p/n;
+$("#vc").textContent=M(c);$("#vd").textContent=M(d);$("#vy").textContent=y;$("#va").textContent=$("#a").value+"%";$("#pay").textContent=M(m)}
+["c","d","y","a"].forEach(x=>$("#"+x).oninput=calc);
+function msg(){const s=sel==null?"":S[sel][I()];return L=="es"?`Hola Nova Builders, quiero cotizar: ${s}.\nNombre: ${$("#n").value}\nTeléfono: ${$("#p").value}`:`Hi Nova Builders, I'd like a quote: ${s}.\nName: ${$("#n").value}\nPhone: ${$("#p").value}`}
+$("#wa").onclick=()=>open("https://wa.me/18019181236?text="+encodeURIComponent(msg()),"_blank");
+$("#em").onclick=()=>location.href="mailto:novabuilders@yahoo.com?subject="+encodeURIComponent("Cotización / Quote")+"&body="+encodeURIComponent(msg());
+
+$("#grid").innerHTML=Array.from({length:12},(_,k)=>`<img src="foto${k+1}.jpg" alt="" onload="$('#gal').hidden=false" onerror="this.remove()">`).join("");
+$("#grid").onclick=e=>{if(e.target.tagName=="IMG"){$("#lb img").src=e.target.src;$("#lb").classList.add("on")}};
+$("#lb").onclick=()=>$("#lb").classList.remove("on");
+const hp=new Image();hp.onload=()=>document.body.classList.add("hasSala");hp.src="sala.jpg";
 setL(L);calc();
 </script>
-</body>
-</html>
+</body></html>
